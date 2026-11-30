@@ -105,16 +105,16 @@ AI can help to shorten a prompt or identify repetitive steps that could be handl
 For questions about this guideline or a proposed use of AI, contact the IPBES Technical Support Unit for Knowledge and Data at [aidin.niamir@senckenberg.de](mailto:aidin.niamir@senckenberg.de)
 
 IPBES Data and Knowledge Management Policy\
-[https://doi.org/10.5281/zenodo.3551078](https://www.google.com/url?q=https://doi.org/10.5281/zenodo.3551078\&sa=D\&source=editors\&ust=1796026852119625\&usg=AOvVaw0lIFa_FCcRvI3uRvINsd_U)
+[https://doi.org/10.5281/zenodo.3551078](https://doi.org/10.5281/zenodo.3551078)
 
 IPBES Code of Practice on the Use of Artificial Intelligence\
-[https://doi.org/10.5281/zenodo.17628864](https://www.google.com/url?q=https://doi.org/10.5281/zenodo.17628864\&sa=D\&source=editors\&ust=1796026852119754\&usg=AOvVaw0K_tZn1hmMrobhFtC_9M4C)
+[https://doi.org/10.5281/zenodo.17628864](https://doi.org/10.5281/zenodo.17628864)
 
 IPBES Assessment Guide on the Use of AI\
-[https://www.ipbes.net/assessment-guide\_use-of-AI](https://www.google.com/url?q=https://www.ipbes.net/assessment-guide_use-of-AI?utm_source%3Dchatgpt.com\&sa=D\&source=editors\&ust=1796026852119855\&usg=AOvVaw2WsF6i1qcbeOX9d8e_p3LJ)
+[https://www.ipbes.net/assessment-guide\_use-of-AI](https://www.ipbes.net/assessment-guide_use-of-AI)
 
 Code of Conduct for IPBES Experts\
-[https://files.ipbes.net/ipbes-web-prod-public-files/2023-02/Code\_of\_conduct\_for\_IPBES\_experts.pdf](https://www.google.com/url?q=https://files.ipbes.net/ipbes-web-prod-public-files/2023-02/Code_of_conduct_for_IPBES_experts.pdf?utm_source%3Dchatgpt.com\&sa=D\&source=editors\&ust=1796026852119969\&usg=AOvVaw0D6nlu2RR_lQH4P5wlV3Ku)
+[https://files.ipbes.net/ipbes-web-prod-public-files/2023-02/Code\_of\_conduct\_for\_IPBES\_experts.pdf](https://files.ipbes.net/ipbes-web-prod-public-files/2023-02/Code_of_conduct_for_IPBES_experts.pdf)
 
 ***
 
@@ -122,7 +122,7 @@ Code of Conduct for IPBES Experts\
 
 \[2] [https://doi.org/10.5281/zenodo.17628864](https://doi.org/10.5281/zenodo.17628864)
 
-\[3] [https://files.ipbes.net/ipbes-web-prod-public-files/2023-02/Code\_of\_conduct\_for\_IPBES\_experts.pdf](https://www.google.com/url?q=https://files.ipbes.net/ipbes-web-prod-public-files/2023-02/Code_of_conduct_for_IPBES_experts.pdf\&sa=D\&source=editors\&ust=1796026852120160\&usg=AOvVaw2soA7wmyUkcoDz0F3ddL5J)&#x20;
+\[3] [https://files.ipbes.net/ipbes-web-prod-public-files/2023-02/Code\_of\_conduct\_for\_IPBES\_experts.pdf ](https://files.ipbes.net/ipbes-web-prod-public-files/2023-02/Code_of_conduct_for_IPBES_experts.pdf)
 
 \[4]  [https://doi.org/10.5281/zenodo.17628864](https://doi.org/10.5281/zenodo.17628864)
 
