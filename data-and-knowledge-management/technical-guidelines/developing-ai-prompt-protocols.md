@@ -14,7 +14,7 @@ Version 1.0
 
 Date: 30 November 2026
 
-DOI: 10.5281/zenodo.24673876
+DOI: [10.5281/zenodo.24673876](https://doi.org/10.5281/zenodo.24673876)
 
 This technical guideline helps IPBES assessment experts and contributing authors apply the IPBES Data and Knowledge Management Policy<sup>\[1]</sup> and the IPBES Code of Practice on the Use of Artificial Intelligence<sup>\[2]</sup> when developing prompt protocols within the IPBES assessment processes. It sets out how to write, test and document prompts when undertaking an AI-assisted task. Whether the task involves a single prompt or a series of prompts, the protocol defines the different steps the experts have to consider and document, including the expectations of what the model should do, which inputs the expert has selected, what the model does, what output it is expected produce, and how authors will verify that output before using it.
 
@@ -118,12 +118,12 @@ Code of Conduct for IPBES Experts\
 
 ***
 
-\[1] https://doi.org/10.5281/zenodo.3551078
+\[1] [https://doi.org/10.5281/zenodo.3551078](https://doi.org/10.5281/zenodo.3551078)
 
-\[2] https://doi.org/10.5281/zenodo.17628864
+\[2] [https://doi.org/10.5281/zenodo.17628864](https://doi.org/10.5281/zenodo.17628864)
 
 \[3] [https://files.ipbes.net/ipbes-web-prod-public-files/2023-02/Code\_of\_conduct\_for\_IPBES\_experts.pdf](https://www.google.com/url?q=https://files.ipbes.net/ipbes-web-prod-public-files/2023-02/Code_of_conduct_for_IPBES_experts.pdf\&sa=D\&source=editors\&ust=1796026852120160\&usg=AOvVaw2soA7wmyUkcoDz0F3ddL5J)&#x20;
 
-\[4]  https://doi.org/10.5281/zenodo.17628864
+\[4]  [https://doi.org/10.5281/zenodo.17628864](https://doi.org/10.5281/zenodo.17628864)
 
-\[5]  https://doi.org/10.5281/zenodo.17628864
+\[5]  [https://doi.org/10.5281/zenodo.17628864](https://doi.org/10.5281/zenodo.17628864)
