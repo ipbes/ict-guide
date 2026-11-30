@@ -24,6 +24,7 @@
   * [Contributing Authors Template Email considering ILK](data-and-knowledge-management/technical-guidelines/contributing-authors-ilk-email.md)
   * [How to Document an Indicator](data-and-knowledge-management/technical-guidelines/how-to-document-an-indicator.md)
   * [Snowballing for Literature](https://ipbes-data.github.io/IPBES_TG_Snowballing/)
+  * [Developing AI Prompt Protocols](data-and-knowledge-management/technical-guidelines/developing-ai-prompt-protocols.md)
 * [Citations of IPBES Assessments](data-and-knowledge-management/citations-of-ipbes-assessments/README.md)
   * [Business and Biodiversity Assessment](data-and-knowledge-management/citations-of-ipbes-assessments/business-and-biodiversity-assessment.md)
   * [Transformative Change Assessment](data-and-knowledge-management/citations-of-ipbes-assessments/transformative-change-assessment.md)
